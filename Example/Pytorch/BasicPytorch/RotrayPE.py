@@ -12,7 +12,7 @@ class Rotraypostionembedding(nn.Module):
         self.max_posEmbeding = max_posEmbeding
         # 每一个注意力头有 几个向量位置编码
         self.rotary_dim = rotary_dim
-        self.half = rotary_dim //  # type: ignore
+        self.half = rotary_dim // 2  # type: ignore
         # 基础theta
         self.theta = theta
         # 计算的旋转频率 
